@@ -1,8 +1,9 @@
-function reverseSentence(sentence: string): string {
+function reverseSentence(sentence: string): 
+string {
   return sentence
     .split(" ")
     .map((word) => word.split("").reverse().join(""))
     .join(" ");
 }
 
-console.log(reverseSentence("we like coding!")); // "ew ekil !gnidoc"
+console.log(reverseSentence("Nima gap bo'talog'im!"));
