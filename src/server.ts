@@ -5,8 +5,8 @@ import mongoose from "mongoose";
 
 mongoose
   .connect(process.env.MONGODB_URL as string)
-  .then(() => {
+  .then((data) => {
     console.log("MongoDB ga ulandi");
-    console.log("Server shu portda yuritti:", process.env.PORT);
+    const PORT = process.env.PORT ?? 3003;
   })
   .catch((err) => console.log("MongoDB ga ulanishda xato:", err));
