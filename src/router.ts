@@ -1,16 +1,5 @@
-import express, { Request, Response } from "express";
+import express from "express";
 const router = express.Router();
-
-router.get("/", (req: Request, res: Response) => {
-  res.send("Home Page");
-});
-
-router.get("/login", (req: Request, res: Response) => {
-  res.send("Login Page");
-});
-
-router.get("/signup", (req: Request, res: Response) => {
-  res.send("Signup Page");
-});
+import memberController from "./controllers/member.controller";
 
 export default router;
